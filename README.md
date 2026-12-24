@@ -2,9 +2,9 @@
 
 # Hey, I'm Beauty 👋
 
-### Exploring the intersection of Backend Systems, AI & Automation.
+### Growing in Backend Systems, AI & Automation
 
-Interested in how software works under the hood, how systems communicate, and how intelligent automation fits into the bigger picture.
+Learning how software works under the hood, how systems communicate, and how to automate real work.
 
 ### 🌐 Let's Connect
 
@@ -40,24 +40,18 @@ Interested in how software works under the hood, how systems communicate, and ho
 
 ```ts
 const nova = {
-  role: "Backend Developer",
+  role: "Backend, Systems & AI Automation Engineer",
   motto: "Don't just use it. Understand how it works.",
 
-  interests: [
-    "Databases",
-    "System Architecture",
-    "APIs & Integrations",
-    "AI",
-    "Automation",
-  ],
+  interests: ["Backend Systems", "Linux & DevOps", "Cloud", "AI Automation"],
 
-  currentFocus: "Strengthening fundamentals",
-  exploring: "Software × AI × Automation",
-  goal: "Build things that solve real-world problems",
+  currentFocus: "SQL & PostgreSQL + C++ DSA",
+  next: "Linux, Docker, APIs & AI Workflows",
+  goal: "Build reliable systems that solve real-world problems",
 };
-```
 
-I'm a developer driven by curiosity, and I like understanding how individual components come together to build useful systems. For me, learning doesn't end when the code works. Understanding *why* it works is just as important.
+```
+I’m carving my path into backend systems, Linux infrastructure, and AI automation—drawn to how data flows, how servers and APIs talk, and *why* code works behind the scenes. Currently deep-diving into SQL, Linux, and C++ DSA while learning and growing by wiring up real-world automation workflows instead of building generic clone apps.
 
 ---
 
@@ -80,26 +74,25 @@ Building a stronger foundation, one concept at a time.
 ![Relational Databases](https://img.shields.io/badge/Relational%20Databases-1f6feb?style=for-the-badge)
 ![Database Design](https://img.shields.io/badge/Database%20Design-1f6feb?style=for-the-badge)
 
-**Systems**<br>
-![Linux & CLI](https://img.shields.io/badge/Linux%20%26%20CLI-238636?style=for-the-badge)
-![Networking](https://img.shields.io/badge/Networking-238636?style=for-the-badge)
-![Servers & Processes](https://img.shields.io/badge/Servers%20%26%20Processes-238636?style=for-the-badge)
-
 **Problem Solving**<br>
 ![C++](https://img.shields.io/badge/C%2B%2B-8957e5?style=for-the-badge)
 ![Data Structures](https://img.shields.io/badge/Data%20Structures-8957e5?style=for-the-badge)
 ![Algorithms](https://img.shields.io/badge/Algorithms-8957e5?style=for-the-badge)
 
+**Up Next: Systems**<br>
+![Linux & CLI](https://img.shields.io/badge/Linux%20%26%20CLI-238636?style=for-the-badge)
+![Networking](https://img.shields.io/badge/Networking-238636?style=for-the-badge)
+![Servers & Processes](https://img.shields.io/badge/Servers%20%26%20Processes-238636?style=for-the-badge)
+
 ---
 
 ### 🤖 EXPLORING THE AI ECOSYSTEM
 
-Exploring how these pieces fit together to build practical applications.
+The pieces I'm working towards, to build practical applications.
 
 ![LLM APIs](https://img.shields.io/badge/LLM%20APIs-30363d?style=for-the-badge)
 ![Structured Outputs](https://img.shields.io/badge/Structured%20Outputs-30363d?style=for-the-badge)
 ![n8n](https://img.shields.io/badge/n8n-30363d?style=for-the-badge)
-![REST APIs](https://img.shields.io/badge/REST%20APIs-30363d?style=for-the-badge)
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-30363d?style=for-the-badge)
 ![RAG](https://img.shields.io/badge/RAG-30363d?style=for-the-badge)
 ![Embeddings](https://img.shields.io/badge/Embeddings-30363d?style=for-the-badge)
@@ -114,16 +107,13 @@ fundamentals_first:   Understand before abstracting
 follow_the_data:      Know how information moves
 build_to_learn:       Turn concepts into working projects
 debug_with_curiosity: Find the cause, not just the fix
-read_the_docs:        Learn from the source
-share_knowledge:      Document and contribute
 ```
-
 ---
 
 ### 🛠️ TECH STACK & TOOLS
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,cpp,python,nodejs,nestjs,mongodb,mysql,git,github,linux,docker,vscode&perline=13" />
+  <img src="https://skillicons.dev/icons?i=js,ts,cpp,python,nodejs,nestjs,mongodb,mysql,git,github,linux,docker,vscode&perline=13" alt="Tech stack icons" />
 </p>
 
 <p align="center">
@@ -131,16 +121,11 @@ share_knowledge:      Document and contribute
 </p>
 
 ---
-
 ### ✨ BEYOND THE CODE
 
-Outside of writing code, I'm interested in:
-
-- Exploring open-source projects and learning from real-world codebases.
-- Building practical projects and experimenting with ideas.
-- Sharing technical learnings and thoughts through writing.
-- Understanding the decisions behind products and software systems.
-- Becoming a better thinker, communicator, and problem solver.
+- Reading real-world codebases through open source.
+- Writing about what I learn and build.
+- Becoming a better thinker, communicator and problem solver.
 
 ---
 
@@ -170,3 +155,4 @@ Outside of writing code, I'm interested in:
  ~ Beauty 🦋 
 
 </div>
+

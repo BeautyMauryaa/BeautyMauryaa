@@ -43,7 +43,7 @@ const nova = {
   role: "Backend, Systems & AI Automation Engineer",
   motto: "Don't just use it. Understand how it works.",
 
-  interests: ["Backend Systems", "Linux & DevOps", "Cloud", "AI Automation"],
+  interests: ["Backend Architecture", "PostgreSQL", "Linux & Docker", "Applied AI & Agents"],
 
   currentFocus: "SQL & PostgreSQL + C++ DSA",
   next: "Linux, Docker, APIs & AI Workflows",
@@ -51,17 +51,32 @@ const nova = {
 };
 
 ```
-I’m carving my path into backend systems, Linux infrastructure, and AI automation—drawn to how data flows, how servers and APIs talk, and *why* code works behind the scenes. Currently deep-diving into SQL, Linux, and C++ DSA while learning and growing by wiring up real-world automation workflows instead of building generic clone apps.
+
+I’m carving my path into backend engineering, Linux infrastructure, and applied AI—drawn to how data flows, how servers and APIs communicate reliably, and *why* systems work behind the scenes. Currently building fault-tolerant Python/FastAPI services, PostgreSQL pipelines, and structured AI agents instead of generic clone apps.
 
 ---
+
+<!-- ### 👩‍💻 ABOUT ME
+
+```ts
+const nova = {
+  role: "Backend & Applied AI Engineer",
+  motto: "Don't just use it. Understand how it works.",
+
+  interests: ["Backend Systems", "PostgreSQL", "Linux & Docker", "AI Workflows"],
+
+  currentFocus: "SQL, PostgreSQL & Python DSA",
+  next: "Linux, Docker, FastAPI & AI Workflows",
+  goal: "Build reliable systems that solve real-world problems",
+}; -->
 
 ### 💼 EXPERIENCE
 
 **Software Engineer Intern, DigiMantra Labs** (Feb – Aug 2026)
 
-- Worked on Node.js/NestJS APIs and MongoDB for LocalAround
-- Worked with JWT/bcrypt authentication, log debugging and unit tests
-- Used Playwright and Git
+- Built and maintained REST APIs using Node.js/NestJS and MongoDB for LocalAround
+- Implemented JWT/bcrypt authentication, log debugging, and unit tests
+- Used Playwright for end-to-end testing and Git for collaborative workflows
 
 ---
 
@@ -75,7 +90,7 @@ Building a stronger foundation, one concept at a time.
 ![Database Design](https://img.shields.io/badge/Database%20Design-1f6feb?style=for-the-badge)
 
 **Problem Solving**<br>
-![C++](https://img.shields.io/badge/C%2B%2B-8957e5?style=for-the-badge)
+<!-- ![C++](https://img.shields.io/badge/C%2B%2B-8957e5?style=for-the-badge) -->
 ![Data Structures](https://img.shields.io/badge/Data%20Structures-8957e5?style=for-the-badge)
 ![Algorithms](https://img.shields.io/badge/Algorithms-8957e5?style=for-the-badge)
 
@@ -113,12 +128,13 @@ debug_with_curiosity: Find the cause, not just the fix
 ### 🛠️ TECH STACK & TOOLS
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,cpp,python,nodejs,nestjs,mongodb,mysql,git,github,linux,docker,vscode&perline=13" alt="Tech stack icons" />
+  <img src="https://skillicons.dev/icons?i=js,cpp,python,nodejs,nestjs,mongodb,mysql,git,github,linux,docker,vscode&perline=13" alt="Tech stack icons" />
 </p>
 
 <p align="center">
-  <sub>JavaScript · TypeScript · C++ · Python · Node.js · NestJS · MongoDB · MySQL · Git · GitHub · Linux · Docker · VS Code</sub>
+  <sub>Python · FastAPI · PostgreSQL · Redis · JavaScript · TypeScript · Node.js · NestJS · MongoDB · MySQL · Git · GitHub · Linux · Docker · VS Code</sub>
 </p>
+
 
 ---
 ### ✨ BEYOND THE CODE

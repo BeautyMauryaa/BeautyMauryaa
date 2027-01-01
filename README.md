@@ -25,9 +25,14 @@ Learning how software works under the hood, how systems communicate, and how to 
     <img src="https://skillicons.dev/icons?i=instagram" width="38" alt="Instagram" />
   </a>
   &nbsp;&nbsp;
+<a href="https://medium.com/@xplrwithnova">
+  <img src="https://cdn.simpleicons.org/medium/000000" width="38" alt="Medium" />
+</a>
+  &nbsp;&nbsp;
   <a href="https://www.youtube.com/@xplrwithnova">
     <img src="https://cdn.simpleicons.org/youtube/FF0000" width="38" alt="YouTube" />
   </a>
+  
 </p>
 
 📫 **beautymaurya9142@gmail.com**
